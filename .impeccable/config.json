@@ -1,0 +1,30 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html",
+          "local-essentials.html",
+          "transportation.html"
+        ],
+        "createdAt": "2026-11-16T02:31:03.469Z",
+        "reason": "Agent verified: full-width header, navigation, and footer backgrounds contain centered 90%-width containers. Browser measurements show 16px gutters at 320px and 19.5px at 390px; text is not flush against the wrapper edges. All nine findings are false positives."
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html",
+          "local-essentials.html",
+          "transportation.html"
+        ],
+        "createdAt": "2026-11-16T02:31:03.550Z",
+        "reason": "User confirmed preserving GoLocal’s existing illustrated style on November 15, 2026. The cream #f7f5ef background is part of that incumbent, documented palette; changing it would replace the approved visual identity."
+      }
+    ]
+  }
+}

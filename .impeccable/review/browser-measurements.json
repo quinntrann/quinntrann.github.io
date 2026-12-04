@@ -1,0 +1,359 @@
+[
+  {
+    "page": "index",
+    "type": "screenshot",
+    "mode": "desktop",
+    "viewport": 1440,
+    "documentWidth": 1440,
+    "bodyWidth": 1440,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [
+      {
+        "src": "images/tempe-neighborhood.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/local-essentials.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/transportation.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/everyday-life.svg",
+        "loaded": true
+      }
+    ],
+    "textSize": "16px"
+  },
+  {
+    "page": "index",
+    "type": "screenshot",
+    "mode": "mobile",
+    "viewport": 390,
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [
+      {
+        "src": "images/tempe-neighborhood.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/local-essentials.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/transportation.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/everyday-life.svg",
+        "loaded": true
+      }
+    ],
+    "textSize": "16px"
+  },
+  {
+    "page": "index",
+    "type": "width",
+    "viewport": 320,
+    "documentWidth": 320,
+    "bodyWidth": 320,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [
+      {
+        "src": "images/tempe-neighborhood.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/local-essentials.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/transportation.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/everyday-life.svg",
+        "loaded": true
+      }
+    ],
+    "textSize": "16px"
+  },
+  {
+    "page": "index",
+    "type": "width",
+    "viewport": 768,
+    "documentWidth": 768,
+    "bodyWidth": 768,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [
+      {
+        "src": "images/tempe-neighborhood.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/local-essentials.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/transportation.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/everyday-life.svg",
+        "loaded": true
+      }
+    ],
+    "textSize": "16px"
+  },
+  {
+    "page": "index",
+    "type": "width",
+    "viewport": 1440,
+    "documentWidth": 1440,
+    "bodyWidth": 1440,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [
+      {
+        "src": "images/tempe-neighborhood.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/local-essentials.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/transportation.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/everyday-life.svg",
+        "loaded": true
+      }
+    ],
+    "textSize": "16px"
+  },
+  {
+    "page": "index",
+    "type": "text200",
+    "viewport": 390,
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [
+      {
+        "src": "images/tempe-neighborhood.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/local-essentials.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/transportation.svg",
+        "loaded": true
+      },
+      {
+        "src": "images/everyday-life.svg",
+        "loaded": true
+      }
+    ],
+    "textSize": "32px"
+  },
+  {
+    "page": "index",
+    "type": "keyboard",
+    "skip": {
+      "text": "Skip to main content",
+      "href": "#main-content",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px"
+    },
+    "hash": "#main-content",
+    "next": {
+      "text": "Start your first week",
+      "href": "#first-week"
+    }
+  },
+  {
+    "page": "local-essentials",
+    "type": "screenshot",
+    "mode": "desktop",
+    "viewport": 1440,
+    "documentWidth": 1440,
+    "bodyWidth": 1440,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [],
+    "textSize": "16px"
+  },
+  {
+    "page": "local-essentials",
+    "type": "screenshot",
+    "mode": "mobile",
+    "viewport": 390,
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [],
+    "textSize": "16px"
+  },
+  {
+    "page": "local-essentials",
+    "type": "width",
+    "viewport": 320,
+    "documentWidth": 320,
+    "bodyWidth": 320,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [],
+    "textSize": "16px"
+  },
+  {
+    "page": "local-essentials",
+    "type": "width",
+    "viewport": 768,
+    "documentWidth": 768,
+    "bodyWidth": 768,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [],
+    "textSize": "16px"
+  },
+  {
+    "page": "local-essentials",
+    "type": "width",
+    "viewport": 1440,
+    "documentWidth": 1440,
+    "bodyWidth": 1440,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [],
+    "textSize": "16px"
+  },
+  {
+    "page": "local-essentials",
+    "type": "text200",
+    "viewport": 390,
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [],
+    "textSize": "32px"
+  },
+  {
+    "page": "local-essentials",
+    "type": "keyboard",
+    "skip": {
+      "text": "Skip to main content",
+      "href": "#main-content",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px"
+    },
+    "hash": "#main-content",
+    "next": {
+      "text": "Home",
+      "href": "index.html"
+    }
+  },
+  {
+    "page": "transportation",
+    "type": "screenshot",
+    "mode": "desktop",
+    "viewport": 1440,
+    "layoutViewport": 1440,
+    "documentWidth": 1440,
+    "bodyWidth": 1440,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [],
+    "textSize": "16px"
+  },
+  {
+    "page": "transportation",
+    "type": "screenshot",
+    "mode": "mobile",
+    "viewport": 390,
+    "layoutViewport": 390,
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [],
+    "textSize": "16px"
+  },
+  {
+    "page": "transportation",
+    "type": "width",
+    "viewport": 320,
+    "layoutViewport": 320,
+    "documentWidth": 320,
+    "bodyWidth": 320,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [],
+    "textSize": "16px"
+  },
+  {
+    "page": "transportation",
+    "type": "width",
+    "viewport": 768,
+    "layoutViewport": 768,
+    "documentWidth": 768,
+    "bodyWidth": 768,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [],
+    "textSize": "16px"
+  },
+  {
+    "page": "transportation",
+    "type": "width",
+    "viewport": 1440,
+    "layoutViewport": 1440,
+    "documentWidth": 1440,
+    "bodyWidth": 1440,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [],
+    "textSize": "16px"
+  },
+  {
+    "page": "transportation",
+    "type": "text200",
+    "viewport": 390,
+    "layoutViewport": 390,
+    "documentWidth": 390,
+    "bodyWidth": 390,
+    "horizontalOverflow": false,
+    "clipped": [],
+    "images": [],
+    "textSize": "32px"
+  },
+  {
+    "page": "transportation",
+    "type": "keyboard",
+    "skip": {
+      "text": "Skip to main content",
+      "href": "#main-content",
+      "outlineStyle": "solid",
+      "outlineWidth": "3px"
+    },
+    "hash": "#main-content",
+    "next": {
+      "text": "Home",
+      "href": "index.html"
+    }
+  }
+]

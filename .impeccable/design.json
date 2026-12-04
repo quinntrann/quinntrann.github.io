@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-16T02:28:54.411873+00:00",
+  "title": "Design System: GoLocal",
+  "extensions": {
+    "colorMeta": {
+      "link-green": {
+        "role": "primary",
+        "displayName": "Link Green",
+        "tonalRamp": [
+          "oklch(15% 0.0137 173.9)",
+          "oklch(27% 0.0274 173.9)",
+          "oklch(39% 0.0439 173.9)",
+          "oklch(51% 0.0549 173.9)",
+          "oklch(63% 0.0549 173.9)",
+          "oklch(75% 0.0439 173.9)",
+          "oklch(87% 0.0247 173.9)",
+          "oklch(95% 0.0099 173.9)"
+        ]
+      },
+      "hover-green": {
+        "role": "primary",
+        "displayName": "Hover Green",
+        "tonalRamp": [
+          "oklch(15% 0.0118 173.4)",
+          "oklch(27% 0.0235 173.4)",
+          "oklch(39% 0.0377 173.4)",
+          "oklch(51% 0.0471 173.4)",
+          "oklch(63% 0.0471 173.4)",
+          "oklch(75% 0.0377 173.4)",
+          "oklch(87% 0.0212 173.4)",
+          "oklch(95% 0.0085 173.4)"
+        ]
+      },
+      "focus-rust": {
+        "role": "secondary",
+        "displayName": "Focus Rust",
+        "tonalRamp": [
+          "oklch(15% 0.0275 35.1)",
+          "oklch(27% 0.0549 35.1)",
+          "oklch(39% 0.0879 35.1)",
+          "oklch(51% 0.1099 35.1)",
+          "oklch(63% 0.1099 35.1)",
+          "oklch(75% 0.0879 35.1)",
+          "oklch(87% 0.0494 35.1)",
+          "oklch(95% 0.0198 35.1)"
+        ]
+      },
+      "forest-text": {
+        "role": "neutral",
+        "displayName": "Forest Text",
+        "tonalRamp": [
+          "oklch(15% 0.0086 171.9)",
+          "oklch(27% 0.0171 171.9)",
+          "oklch(39% 0.0274 171.9)",
+          "oklch(51% 0.0343 171.9)",
+          "oklch(63% 0.0343 171.9)",
+          "oklch(75% 0.0274 171.9)",
+          "oklch(87% 0.0154 171.9)",
+          "oklch(95% 0.0062 171.9)"
+        ]
+      },
+      "cream-page": {
+        "role": "neutral",
+        "displayName": "Cream Page",
+        "tonalRamp": [
+          "oklch(15% 0.0021 91.5)",
+          "oklch(27% 0.0041 91.5)",
+          "oklch(39% 0.0066 91.5)",
+          "oklch(51% 0.0082 91.5)",
+          "oklch(63% 0.0082 91.5)",
+          "oklch(75% 0.0066 91.5)",
+          "oklch(87% 0.0037 91.5)",
+          "oklch(95% 0.0015 91.5)"
+        ]
+      },
+      "white-surface": {
+        "role": "neutral",
+        "displayName": "White Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(27% 0.0000 0.0)",
+          "oklch(39% 0.0000 0.0)",
+          "oklch(51% 0.0000 0.0)",
+          "oklch(63% 0.0000 0.0)",
+          "oklch(75% 0.0000 0.0)",
+          "oklch(87% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "pale-sage": {
+        "role": "neutral",
+        "displayName": "Pale Sage",
+        "tonalRamp": [
+          "oklch(15% 0.0028 123.5)",
+          "oklch(27% 0.0055 123.5)",
+          "oklch(39% 0.0089 123.5)",
+          "oklch(51% 0.0111 123.5)",
+          "oklch(63% 0.0111 123.5)",
+          "oklch(75% 0.0089 123.5)",
+          "oklch(87% 0.0050 123.5)",
+          "oklch(95% 0.0020 123.5)"
+        ]
+      },
+      "shell-border": {
+        "role": "neutral",
+        "displayName": "Shell Border",
+        "tonalRamp": [
+          "oklch(15% 0.0037 142.2)",
+          "oklch(27% 0.0074 142.2)",
+          "oklch(39% 0.0119 142.2)",
+          "oklch(51% 0.0149 142.2)",
+          "oklch(63% 0.0149 142.2)",
+          "oklch(75% 0.0119 142.2)",
+          "oklch(87% 0.0067 142.2)",
+          "oklch(95% 0.0027 142.2)"
+        ]
+      },
+      "content-border": {
+        "role": "neutral",
+        "displayName": "Content Border",
+        "tonalRamp": [
+          "oklch(15% 0.0056 139.0)",
+          "oklch(27% 0.0113 139.0)",
+          "oklch(39% 0.0180 139.0)",
+          "oklch(51% 0.0225 139.0)",
+          "oklch(63% 0.0225 139.0)",
+          "oklch(75% 0.0180 139.0)",
+          "oklch(87% 0.0101 139.0)",
+          "oklch(95% 0.0041 139.0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Home hero",
+        "purpose": "Home hero heading; 2.25rem at max-width:48rem."
+      },
+      "page-title": {
+        "displayName": "Guide title",
+        "purpose": "Guide-page title; 2.25rem at max-width:48rem."
+      },
+      "brand": {
+        "displayName": "Site name",
+        "purpose": "GoLocal wordmark text beside the GL mark."
+      },
+      "headline": {
+        "displayName": "Section heading",
+        "purpose": "Major home and guide sections."
+      },
+      "card-title": {
+        "displayName": "Card heading",
+        "purpose": "Home guide-card heading."
+      },
+      "title": {
+        "displayName": "Guide subheading",
+        "purpose": "Guide subsections and note headings."
+      },
+      "intro": {
+        "displayName": "Introduction",
+        "purpose": "Opening paragraph on home and guide pages."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text and primary navigation."
+      },
+      "label": {
+        "displayName": "Small text",
+        "purpose": "Skip link, breadcrumbs, and footer text."
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": [
+      {
+        "name": "stack-content",
+        "value": "48rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Action link",
+      "kind": "button",
+      "refersTo": "action-link",
+      "description": "The implemented filled anchor for a next step or companion guide.",
+      "html": "<a class=\"ds-action-link\" href=\"#first-week\">Start your first week</a>",
+      "css": ".ds-action-link{font-family:\"Segoe UI\",Arial,sans-serif;font-size:1rem;line-height:1.6;display:inline-block;padding:0.75rem 1.25rem;border:2px solid #214f43;border-radius:0.25rem;background:#214f43;color:#ffffff;font-weight:700;text-decoration:none}.ds-action-link:hover{border-color:#163c32;background:#163c32;color:#ffffff}.ds-action-link:focus,.ds-action-link:focus-visible{outline:3px solid #8b3e2b;outline-offset:4px;}"
+    },
+    {
+      "name": "Masthead",
+      "kind": "custom",
+      "description": "Existing bordered GL home link with a site name and tagline.",
+      "html": "<div class=\"ds-brand\"><a class=\"ds-logo-mark\" href=\"index.html\" title=\"GoLocal home\">GL</a><div class=\"ds-brand-copy\"><p class=\"ds-site-name\">GoLocal</p><p class=\"ds-site-tagline\">Practical guides for newcomers in Tempe and Phoenix</p></div></div>",
+      "css": ".ds-brand{font-family:\"Segoe UI\",Arial,sans-serif;font-size:1rem;line-height:1.6;display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem;color:#243d35;background:#ffffff}.ds-logo-mark{display:inline-block;padding:0.5rem 0.85rem;border:2px solid #214f43;color:#214f43;font-size:2rem;font-weight:700;line-height:1.3;text-decoration:none}.ds-brand-copy{flex:1 1 15rem}.ds-site-name{margin:0;font-size:2.5rem;font-weight:700;line-height:1.2}.ds-site-tagline{margin:0.4rem 0 0}.ds-logo-mark:hover{color:#8b3e2b}.ds-logo-mark:focus,.ds-logo-mark:focus-visible{outline:3px solid #8b3e2b;outline-offset:4px;}"
+    },
+    {
+      "name": "Main navigation",
+      "kind": "nav",
+      "refersTo": "navigation-link",
+      "description": "The six-destination wrapping navigation, showing the current page.",
+      "html": "<div class=\"ds-site-navigation\" title=\"Main navigation\"><ul class=\"ds-navigation-links\"><li class=\"ds-current-page\"><a href=\"index.html\"><strong>Home</strong></a></li><li><a href=\"local-essentials.html\">Local Essentials</a></li><li><a href=\"transportation.html\">Transportation</a></li><li><a href=\"index.html#first-week\">Getting Started</a></li><li><a href=\"index.html#everyday-life\">Everyday Life</a></li><li><a href=\"index.html#support\">Contact</a></li></ul></div>",
+      "css": ".ds-site-navigation{font-family:\"Segoe UI\",Arial,sans-serif;font-size:1rem;line-height:1.6;border-bottom:1px solid #d5ddd4;background:#ffffff}.ds-navigation-links{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem 1.5rem;width:90%;max-width:68rem;margin:0 auto;padding:1rem 0;list-style:none}.ds-navigation-links a{color:#214f43;text-decoration:underline;text-underline-offset:0.2em;display:inline-flex;align-items:center;min-height:2.75rem;padding:0.5rem 0}.ds-current-page a{text-decoration-thickness:0.15em}.ds-navigation-links a:hover{color:#8b3e2b}.ds-navigation-links a:focus,.ds-navigation-links a:focus-visible{outline:3px solid #8b3e2b;outline-offset:4px;}"
+    },
+    {
+      "name": "Guide card",
+      "kind": "card",
+      "refersTo": "guide-card",
+      "description": "A home-page guide card with its actual inline SVG and named link.",
+      "html": "<div class=\"ds-guide-card\"><svg aria-hidden=\"true\" class=\"ds-guide-icon\" xmlns=\"http://www.w3.org/2000/svg\" width=\"48\" height=\"48\" viewBox=\"0 0 48 48\">\n  \n  <g fill=\"none\" stroke=\"#214f43\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M9 20h30v21H9Zm-3 0 5-13h26l5 13Z\" />\n    <path d=\"M6 20c0 6 9 6 9 0 0 6 9 6 9 0 0 6 9 6 9 0 0 6 9 6 9 0M15 20l3-13m6 13V7m9 13L30 7\" />\n    <path d=\"M15 41V30h10v11m6-11h3v5h-3Z\" />\n  </g>\n</svg>\n<h3>Local Essentials</h3><p>Find groceries, pharmacies, banks, and student support.</p><p class=\"ds-card-action\"><a href=\"local-essentials.html\">Read the Local Essentials guide</a></p></div>",
+      "css": ".ds-guide-card{font-family:\"Segoe UI\",Arial,sans-serif;font-size:1rem;line-height:1.6;display:flex;flex-direction:column;padding:1.75rem;border:1px solid #c7d2c4;border-radius:0.5rem;background:#ffffff;color:#243d35;scroll-margin-top:1.5rem}.ds-guide-icon{display:block}.ds-guide-card h3{margin:1rem 0 0.75rem;font-size:1.35rem;font-weight:700;line-height:1.3}.ds-guide-card p{margin:0 0 1.25rem}.ds-guide-card .ds-card-action{margin-top:auto;margin-bottom:0;padding-top:0.5rem;font-weight:600}.ds-card-action a{color:#214f43;text-decoration:underline;text-underline-offset:0.2em;display:inline-flex;align-items:center;min-height:2.75rem}.ds-card-action a:hover{color:#8b3e2b}.ds-card-action a:focus,.ds-card-action a:focus-visible{outline:3px solid #8b3e2b;outline-offset:4px;}"
+    },
+    {
+      "name": "Page contents",
+      "kind": "nav",
+      "description": "The guide topic list, above reading content on compact screens.",
+      "html": "<div class=\"ds-page-contents\"><h2>On this page</h2><ul><li><a href=\"#first-shopping-trip\">Your first shopping trip</a></li><li><a href=\"#phone-service\">Phone service</a></li><li><a href=\"#banking-questions\">Banking questions</a></li><li><a href=\"#student-support\">Student support</a></li></ul></div>",
+      "css": ".ds-page-contents{font-family:\"Segoe UI\",Arial,sans-serif;font-size:1rem;line-height:1.6;padding-top:1.25rem;border-top:1px solid #c7d2c4;color:#243d35}.ds-page-contents h2{margin:0 0 0.5rem;font-size:1.125rem;font-weight:700;line-height:1.3}.ds-page-contents ul{margin:0;padding:0;list-style:none}.ds-page-contents a{color:#214f43;text-decoration:underline;text-underline-offset:0.2em;display:inline-flex;align-items:center;min-height:2.75rem;padding:0.5rem 0}.ds-page-contents a:hover{color:#8b3e2b}.ds-page-contents a:focus,.ds-page-contents a:focus-visible{outline:3px solid #8b3e2b;outline-offset:4px;}@media(max-width:48rem){.ds-page-contents{padding-bottom:1.25rem;border-bottom:1px solid #c7d2c4}}"
+    },
+    {
+      "name": "Guide note",
+      "kind": "card",
+      "refersTo": "guide-note",
+      "description": "A pale sage note containing an existing practical checklist.",
+      "html": "<div class=\"ds-guide-note\"><h3>Before you leave</h3><ul><li>Save the store's address and opening hours.</li><li>Bring your shopping list and a reusable bag.</li><li><a href=\"transportation.html#plan-your-trip\">Plan both your outward and return trips.</a></li></ul></div>",
+      "css": ".ds-guide-note{font-family:\"Segoe UI\",Arial,sans-serif;font-size:1rem;line-height:1.6;margin-top:1.75rem;padding:1.5rem;background:#edf0e8;border-radius:0.5rem;color:#243d35}.ds-guide-note h3{margin:0 0 0.75rem;font-size:1.25rem;font-weight:700;line-height:1.3}.ds-guide-note ul{margin:0;padding-left:1.25rem}.ds-guide-note li+li{margin-top:0.5rem}.ds-guide-note a{color:#214f43;text-decoration:underline;text-underline-offset:0.2em;}.ds-guide-note a:hover{color:#8b3e2b}.ds-guide-note a:focus,.ds-guide-note a:focus-visible{outline:3px solid #8b3e2b;outline-offset:4px;}"
+    },
+    {
+      "name": "Comparison table",
+      "kind": "custom",
+      "refersTo": "table-cell",
+      "description": "The existing semantic two-column comparison with wrapping cell text.",
+      "html": "<table class=\"ds-comparison-table\"><caption>Local and campus travel at a glance</caption><thead><tr><th scope=\"col\">Travel option</th><th scope=\"col\">What to plan for</th></tr></thead><tbody><tr><th scope=\"row\">Bus and light rail</th><td>For trips across the Phoenix area. Check your stops, direction, transfers, and current fare before leaving.</td></tr><tr><th scope=\"row\">Tempe streetcar</th><td>Another option near the Tempe campus. Check whether its route serves both your starting point and destination.</td></tr></tbody></table>",
+      "css": ".ds-comparison-table{font-family:\"Segoe UI\",Arial,sans-serif;font-size:1rem;line-height:1.6;width:100%;margin:1.5rem 0;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums;color:#243d35}.ds-comparison-table caption{margin-bottom:0.75rem;font-size:0.9375rem;text-align:left}.ds-comparison-table th,.ds-comparison-table td{padding:1rem;border-bottom:1px solid #c7d2c4;vertical-align:top;overflow-wrap:anywhere}.ds-comparison-table thead th{background:#edf0e8}.ds-comparison-table tbody th{width:28%}@media(max-width:48rem){.ds-comparison-table th,.ds-comparison-table td{padding:0.75rem 0.5rem}.ds-comparison-table tbody th{width:34%}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "GoLocal's illustrated neighborhood guides",
+    "overview": "This is a descriptive record of the existing site, not a new identity. Cream pages, forest text, green links, local SVG illustrations, and a system sans serif carry the user-approved visual style. Broad spacing and plain headings keep practical guide content easy to scan.\n\nThe home page pairs a neighborhood illustration with three guide cards. Text-led guide pages inherit the same masthead, navigation, footer, colors, and action links. Illustration colors belong to their supplied assets; they do not establish additional interface accents.",
+    "keyCharacteristics": [
+      "Light cream canvas with white framing and pale sage notes.",
+      "Readable system sans serif and persistent underlined links.",
+      "Flat, bordered cards and locally drawn SVG artwork.",
+      "Wrapping navigation and stacked content on compact screens."
+    ],
+    "rules": [
+      {
+        "name": "The Same Content Rule",
+        "body": "Compact layouts stack the existing content without hiding guide topics.",
+        "section": "layout"
+      },
+      {
+        "name": "The Visible Link Rule",
+        "body": "Keep ordinary links underlined and preserve the visible focus outline.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** reuse the shared light palette, system font, and local SVG assets.",
+      "**Do** preserve underlined destinations, visible focus, and wrapping link groups.",
+      "**Do** stack contents before guide text at compact widths and keep table cells able to wrap."
+    ],
+    "donts": [
+      "**Don't** replace the approved illustrated identity when adding a guide page.",
+      "**Don't** turn a whole guide card into a link; retain its named action.",
+      "**Don't** infer dark themes, inputs, chips, or extra button variants from this record; those patterns are unimplemented."
+    ]
+  }
+}
