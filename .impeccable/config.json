@@ -24,6 +24,17 @@
         ],
         "createdAt": "2026-11-16T02:31:03.550Z",
         "reason": "User confirmed preserving GoLocal’s existing illustrated style on November 15, 2026. The cream #f7f5ef background is part of that incumbent, documented palette; changing it would replace the approved visual identity."
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "contact.html",
+          "everyday-life.html",
+          "getting-started.html"
+        ],
+        "createdAt": "2026-12-04T21:53:22.598Z",
+        "reason": "Agent verified: all three pages inherit the existing #f7f5ef background documented in DESIGN.md and approved for the final guide extension in Plan Canvas."
       }
     ]
   }
