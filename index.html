@@ -1,104 +1,100 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="GoLocal offers practical guides for international students and travelers settling into everyday life in Tempe and Phoenix, Arizona." />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GoLocal offers practical guides for international students and travelers settling into everyday life in Tempe and Phoenix, Arizona.">
     <title>GoLocal | Newcomer Guides for Tempe and Phoenix</title>
-    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
-    <link rel="stylesheet" type="text/css" href="styles.css" />
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body id="top">
     <p class="skip-navigation"><a href="#main-content">Skip to main content</a></p>
 
-    <div id="site-header" class="site-header">
+    <header id="site-header" class="site-header">
         <div class="container brand">
-            <a class="logo-mark" href="index.html" title="GoLocal home">GL</a>
+            <a class="logo-mark" href="index.html" aria-label="GoLocal home">GL</a>
             <div class="brand-copy">
                 <p class="site-name">GoLocal</p>
                 <p class="site-tagline">Practical guides for newcomers in Tempe and Phoenix</p>
             </div>
         </div>
-    </div>
+    </header>
 
-    <div id="site-navigation" class="site-navigation" title="Main navigation">
+    <nav id="site-navigation" class="site-navigation" aria-label="Main navigation">
         <ul class="container navigation-links">
-            <li class="current-page"><a href="index.html"><strong>Home</strong></a></li>
+            <li class="current-page"><a href="index.html" aria-current="page">Home</a></li>
             <li><a href="local-essentials.html">Local Essentials</a></li>
             <li><a href="transportation.html">Transportation</a></li>
-            <li><a href="#first-week">Getting Started</a></li>
-            <li><a href="#everyday-life">Everyday Life</a></li>
-            <li><a href="#support">Contact</a></li>
+            <li><a href="getting-started.html">Getting Started</a></li>
+            <li><a href="everyday-life.html">Everyday Life</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
-    </div>
+    </nav>
 
-    <div id="main-content" class="container site-main">
-        <div id="welcome" class="hero">
+    <main id="main-content" class="container site-main" tabindex="-1">
+        <section id="welcome" class="hero">
             <div class="hero-copy">
                 <h1>Feel at home in Tempe and Phoenix</h1>
                 <p class="intro">Practical guides for international students and travelers
                     settling into everyday life in the United States.</p>
-                <p><a class="button" href="#first-week">Start your first week</a></p>
+                <p><a class="button" href="getting-started.html">Start your first week</a></p>
             </div>
-            <div class="hero-artwork">
-                <img src="images/tempe-neighborhood.svg" width="640" height="420"
-                    alt="Original GoLocal illustration of neighborhood homes, desert mountains, and a light rail train." />
-            </div>
-        </div>
+            <figure class="hero-artwork">
+                <img src="images/tempe-town-lake.webp" width="1100" height="735"
+                    alt="Lights from a bridge and downtown Tempe reflect in Tempe Town Lake at night.">
+                <figcaption>Tempe Town Lake. <a href="https://www.pexels.com/photo/night-view-of-tempe-bridge-and-skyline-reflection-36845786/">Photo by Roy Serafin</a> on Pexels.</figcaption>
+            </figure>
+        </section>
 
-        <div id="guides" class="guides">
+        <section id="guides" class="guides">
             <h2>Explore essential guides</h2>
             <div class="guide-grid">
-                <div id="local-essentials" class="guide-card">
-                    <img class="guide-icon" src="images/local-essentials.svg" width="48" height="48" alt="" />
+                <section id="local-essentials" class="guide-card">
                     <h3>Local Essentials</h3>
                     <p>Find groceries, pharmacies, banks, and student support.</p>
-                    <p class="card-action"><a href="local-essentials.html">Read the Local Essentials guide</a></p>
-                </div>
-                <div id="transportation" class="guide-card">
-                    <img class="guide-icon" src="images/transportation.svg" width="48" height="48" alt="" />
+                    <p class="card-action"><a href="local-essentials.html">Explore local essentials</a></p>
+                </section>
+                <section id="transportation" class="guide-card">
                     <h3>Transportation</h3>
                     <p>Compare ways to travel and prepare for a local trip.</p>
-                    <p class="card-action"><a href="transportation.html">Read the Transportation guide</a></p>
-                </div>
-                <div id="everyday-life" class="guide-card">
-                    <img class="guide-icon" src="images/everyday-life.svg" width="48" height="48" alt="" />
+                    <p class="card-action"><a href="transportation.html">Compare transit options</a></p>
+                </section>
+                <section id="everyday-life" class="guide-card">
                     <h3>Everyday Life</h3>
                     <p>Find tips for shopping, checking receipts, and everyday purchases.</p>
-                    <p class="card-action"><a href="https://consumer.ftc.gov/articles/online-shopping">Read FTC shopping tips</a></p>
-                </div>
+                    <p class="card-action"><a href="everyday-life.html">Read everyday tips</a></p>
+                </section>
             </div>
-        </div>
+        </section>
 
         <div class="home-details">
-            <div id="first-week" class="first-week">
+            <section id="first-week" class="first-week">
                 <h2>Your first week</h2>
                 <ul class="first-week-list">
                     <li>Find groceries and a pharmacy.</li>
                     <li>Plan a route to campus or your stay.</li>
                     <li>Review phone and banking questions.</li>
                 </ul>
-            </div>
-            <div id="support" class="support">
+            </section>
+            <section id="support" class="support">
                 <h2>Need support?</h2>
-                <p>Find official student resources or contact ASU's International
+                <p>Find official student resources or contact ASU’s International
                     Students and Scholars Center for help settling in.</p>
                 <ul class="support-links">
                     <li><a href="https://issc.asu.edu/">ASU ISSC</a></li>
                     <li><a href="https://issc.asu.edu/f-1j-1-students/resources">Student resources</a></li>
                 </ul>
-            </div>
+            </section>
         </div>
-    </div>
+    </main>
 
-    <div id="site-footer" class="site-footer">
+    <footer id="site-footer" class="site-footer">
         <div class="container">
             <ul class="footer-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="local-essentials.html">Local Essentials</a></li>
                 <li><a href="transportation.html">Transportation</a></li>
-                <li><a href="#support">Contact</a></li>
+                <li><a href="contact.html">Contact</a></li>
                 <li><a href="#site-navigation">Site navigation</a></li>
                 <li><a href="https://issc.asu.edu/">ASU ISSC</a></li>
                 <li class="back-to-top"><a href="#top">Back to top</a></li>
@@ -106,6 +102,6 @@
             <p>Student support: <a href="https://issc.asu.edu/">issc.asu.edu</a></p>
             <p class="copyright">Copyright &#169; 2026 GoLocal. Student project.</p>
         </div>
-    </div>
+    </footer>
 </body>
 </html>

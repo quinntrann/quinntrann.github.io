@@ -1,0 +1,33 @@
+GoLocal media credits
+
+The media files are licensed separately from the GoLocal site code.
+
+images/tempe-town-lake.webp
+Night View of Tempe Bridge and Skyline Reflection, photograph by Roy Serafin.
+Source: https://www.pexels.com/photo/night-view-of-tempe-bridge-and-skyline-reflection-36845786/
+License: https://www.pexels.com/license/
+Resized and converted to WebP.
+
+images/asu-palm-walk.webp
+ASU Palm Walk 2025, photograph by Sammi Brie.
+Source: https://commons.wikimedia.org/wiki/File:ASU_Palm_Walk_2025.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Resized and converted to WebP.
+
+images/tempe-marketplace.webp
+Tempe Marketplace, photograph by Cygnusloop99.
+Source: https://commons.wikimedia.org/wiki/File:Tempe_Marketplace_-_2008-04-17_-_Image6.JPG
+License: https://creativecommons.org/licenses/by-sa/3.0/
+Resized and converted to WebP under the same license.
+
+images/papago-park.webp
+Last Light on a Papago Park Pond, photograph by Chris English.
+Source: https://commons.wikimedia.org/wiki/File:2014,_Last_Light_on_a_Papago_Park_Pond_-_panoramio.jpg
+License: https://creativecommons.org/licenses/by-sa/3.0/
+Resized and converted to WebP under the same license.
+
+media/tempe-aerial.mp4 and images/tempe-aerial-poster.jpg
+Drone Footage of Tempe City in Arizona and its preview, by Advancer Drones.
+Source: https://www.pexels.com/video/drone-footage-of-tempe-city-in-arizona-12107341/
+License: https://www.pexels.com/license/
+The MP4 uses Pexels’ smaller rendition with its silent audio track removed.
